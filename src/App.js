@@ -272,10 +272,6 @@ function AssessmentForm({ assessment, onBack }) {
   const scoreInfo = getScoreLabel(score, assessment.maxScore);
   const progress = (answeredCount / total) * 100;
 
-  const handleSelect = (idx, value) => {
-    setAnswers((prev) => ({ ...prev, [idx]: value }));
-  };
-
   const handleReset = () => { setAnswers({}); setSelectedOi({}); };
 
   return (
